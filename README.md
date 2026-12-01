@@ -142,6 +142,7 @@
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Akshaya4126/Leetcode-python/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
+| [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
@@ -219,6 +220,7 @@
 | [0027-remove-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
 ## String Matching
 |  |
 | ------- |
