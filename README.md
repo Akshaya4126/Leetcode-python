@@ -20,6 +20,7 @@
 | [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
@@ -245,6 +246,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/Akshaya4126/Leetcode-python/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0120-triangle) |
@@ -432,6 +434,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Akshaya4126/Leetcode-python/tree/master/0134-gas-station) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
