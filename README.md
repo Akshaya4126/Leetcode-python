@@ -574,4 +574,5 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Akshaya4126/Leetcode-python/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
