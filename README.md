@@ -190,6 +190,7 @@
 | [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 ## Sorting
@@ -221,6 +222,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/Akshaya4126/Leetcode-python/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
@@ -358,6 +360,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Memoization
 |  |
