@@ -175,6 +175,7 @@
 | [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
+| [0151-reverse-words-in-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
@@ -263,6 +264,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0148-sort-list) |
+| [0151-reverse-words-in-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/0151-reverse-words-in-a-string) |
 ## String Matching
 |  |
 | ------- |
