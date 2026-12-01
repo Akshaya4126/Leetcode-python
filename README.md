@@ -28,6 +28,7 @@
 | [0136-single-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
@@ -124,6 +125,7 @@
 | [0143-reorder-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/Akshaya4126/Leetcode-python/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
@@ -202,6 +204,7 @@
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Akshaya4126/Leetcode-python/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Akshaya4126/Leetcode-python/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/Akshaya4126/Leetcode-python/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
