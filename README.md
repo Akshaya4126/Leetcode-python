@@ -39,6 +39,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -161,6 +162,7 @@
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## String
 |  |
 | ------- |
@@ -311,6 +313,7 @@
 | [0147-insertion-sort-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0206-reverse-linked-list) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Recursion
 |  |
 | ------- |
@@ -348,6 +351,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Memoization
 |  |
 | ------- |
@@ -378,6 +382,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/Akshaya4126/Leetcode-python/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -445,6 +450,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -462,4 +468,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0142-linked-list-cycle-ii) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
