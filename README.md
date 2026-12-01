@@ -27,6 +27,7 @@
 | [0134-gas-station](https://github.com/Akshaya4126/Leetcode-python/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
@@ -136,6 +137,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Akshaya4126/Leetcode-python/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Akshaya4126/Leetcode-python/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
@@ -159,6 +161,7 @@
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
@@ -202,6 +205,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akshaya4126/Leetcode-python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
@@ -259,6 +263,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Akshaya4126/Leetcode-python/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 ## Linked List
 |  |
 | ------- |
@@ -312,6 +317,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Akshaya4126/Leetcode-python/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
 ## Newton's Method
@@ -411,4 +417,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
