@@ -23,6 +23,7 @@
 | [0045-jump-game-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Akshaya4126/Leetcode-python/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/Akshaya4126/Leetcode-python/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
@@ -232,6 +233,7 @@
 | [0013-roman-to-integer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Akshaya4126/Leetcode-python/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Akshaya4126/Leetcode-python/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/Akshaya4126/Leetcode-python/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Akshaya4126/Leetcode-python/tree/master/0069-sqrtx) |
@@ -481,6 +483,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/Akshaya4126/Leetcode-python/tree/master/0048-rotate-image) |
 | [0130-surrounded-regions](https://github.com/Akshaya4126/Leetcode-python/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
