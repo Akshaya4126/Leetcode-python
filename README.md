@@ -19,6 +19,7 @@
 | [0035-search-insert-position](https://github.com/Akshaya4126/Leetcode-python/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0040-combination-sum-ii) |
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
@@ -260,6 +261,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0040-combination-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 ## Number Theory
