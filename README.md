@@ -17,6 +17,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Akshaya4126/Leetcode-python/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
@@ -160,6 +161,7 @@
 | [0012-integer-to-roman](https://github.com/Akshaya4126/Leetcode-python/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Akshaya4126/Leetcode-python/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Akshaya4126/Leetcode-python/tree/master/0133-clone-graph) |
@@ -462,6 +464,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
 | [0130-surrounded-regions](https://github.com/Akshaya4126/Leetcode-python/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
