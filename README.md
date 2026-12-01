@@ -83,6 +83,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/Akshaya4126/Leetcode-python/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -140,6 +141,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/Akshaya4126/Leetcode-python/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0543-diameter-of-binary-tree) |
 ## Stack
@@ -152,12 +154,14 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Akshaya4126/Leetcode-python/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/Akshaya4126/Leetcode-python/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Akshaya4126/Leetcode-python/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/Akshaya4126/Leetcode-python/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
@@ -399,6 +403,7 @@
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -561,4 +566,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
