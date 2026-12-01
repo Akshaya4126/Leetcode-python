@@ -25,6 +25,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Akshaya4126/Leetcode-python/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Akshaya4126/Leetcode-python/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/Akshaya4126/Leetcode-python/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0136-single-number) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
@@ -318,6 +319,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Akshaya4126/Leetcode-python/tree/master/0231-power-of-two) |
 ## DP on Trees
 |  |
