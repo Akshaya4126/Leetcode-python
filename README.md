@@ -151,6 +151,7 @@
 | [0058-length-of-last-word](https://github.com/Akshaya4126/Leetcode-python/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
@@ -193,6 +194,7 @@
 | [0120-triangle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akshaya4126/Leetcode-python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
@@ -202,6 +204,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0022-generate-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/Akshaya4126/Leetcode-python/tree/master/0131-palindrome-partitioning) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 ## Number Theory
 |  |
