@@ -14,6 +14,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Akshaya4126/Leetcode-python/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Akshaya4126/Leetcode-python/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Akshaya4126/Leetcode-python/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Akshaya4126/Leetcode-python/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0153-find-minimum-in-rotated-sorted-array) |
