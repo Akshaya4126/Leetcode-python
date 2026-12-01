@@ -39,6 +39,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
+| [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Binary Search
 |  |
@@ -48,6 +49,7 @@
 | [0069-sqrtx](https://github.com/Akshaya4126/Leetcode-python/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
+| [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 ## Tree
 |  |
 | ------- |
@@ -449,6 +451,7 @@
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
+| [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 ## Doubly-Linked List
 |  |
 | ------- |
