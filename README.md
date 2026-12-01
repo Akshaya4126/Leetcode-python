@@ -135,6 +135,7 @@
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Akshaya4126/Leetcode-python/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Akshaya4126/Leetcode-python/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
@@ -269,6 +270,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/Akshaya4126/Leetcode-python/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0138-copy-list-with-random-pointer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0206-reverse-linked-list) |
 ## Recursion
