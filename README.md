@@ -57,6 +57,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Akshaya4126/Leetcode-python/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -72,6 +73,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/Akshaya4126/Leetcode-python/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/Akshaya4126/Leetcode-python/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Akshaya4126/Leetcode-python/tree/master/0133-clone-graph) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0543-diameter-of-binary-tree) |
@@ -108,6 +110,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Akshaya4126/Leetcode-python/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0543-diameter-of-binary-tree) |
 ## Stack
@@ -116,6 +119,7 @@
 | [0020-valid-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/Akshaya4126/Leetcode-python/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
