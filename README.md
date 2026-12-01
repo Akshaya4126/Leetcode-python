@@ -139,6 +139,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/Akshaya4126/Leetcode-python/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
@@ -245,6 +246,7 @@
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0142-linked-list-cycle-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -279,6 +281,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0138-copy-list-with-random-pointer](https://github.com/Akshaya4126/Leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0206-reverse-linked-list) |
 ## Recursion
@@ -428,4 +431,5 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Akshaya4126/Leetcode-python/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
