@@ -570,4 +570,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Akshaya4126/Leetcode-python/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
