@@ -43,6 +43,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/Akshaya4126/Leetcode-python/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akshaya4126/Leetcode-python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
@@ -181,6 +182,7 @@
 | [0146-lru-cache](https://github.com/Akshaya4126/Leetcode-python/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Akshaya4126/Leetcode-python/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0166-fraction-to-recurring-decimal) |
+| [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
@@ -228,6 +230,7 @@
 | [0147-insertion-sort-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/Akshaya4126/Leetcode-python/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Akshaya4126/Leetcode-python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
@@ -384,6 +387,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
@@ -445,6 +449,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -549,4 +554,8 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Akshaya4126/Leetcode-python/tree/master/0164-maximum-gap) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
