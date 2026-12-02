@@ -282,6 +282,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/2769-find-the-maximum-achievable-number) |
+| [3360-stone-removal-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -433,6 +434,7 @@
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
+| [3360-stone-removal-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Memoization
 |  |
