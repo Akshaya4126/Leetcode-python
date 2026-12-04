@@ -250,6 +250,7 @@
 | [0187-repeated-dna-sequences](https://github.com/Akshaya4126/Leetcode-python/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/Akshaya4126/Leetcode-python/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/0551-student-attendance-record-i) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
@@ -507,6 +508,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Akshaya4126/Leetcode-python/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/Akshaya4126/Leetcode-python/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/Akshaya4126/Leetcode-python/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -539,6 +541,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Akshaya4126/Leetcode-python/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0179-largest-number) |
+| [0420-strong-password-checker](https://github.com/Akshaya4126/Leetcode-python/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
 ## Merge Sort
 |  |
