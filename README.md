@@ -238,6 +238,7 @@
 | [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 ## Sorting
 |  |
@@ -444,6 +445,7 @@
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Memoization
