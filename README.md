@@ -56,6 +56,7 @@
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
+| [1480-running-sum-of-1d-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Akshaya4126/Leetcode-python/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -628,4 +629,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Akshaya4126/Leetcode-python/tree/master/3411-maximum-subarray-with-equal-products) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
