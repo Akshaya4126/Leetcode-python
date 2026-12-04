@@ -28,6 +28,7 @@
 | [0049-group-anagrams](https://github.com/Akshaya4126/Leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Akshaya4126/Leetcode-python/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Akshaya4126/Leetcode-python/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0119-pascals-triangle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0119-pascals-triangle-ii) |
@@ -162,6 +163,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
@@ -666,4 +668,9 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
