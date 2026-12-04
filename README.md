@@ -237,6 +237,7 @@
 | [0187-repeated-dna-sequences](https://github.com/Akshaya4126/Leetcode-python/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
+| [0551-student-attendance-record-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/0551-student-attendance-record-i) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/2243-calculate-digit-sum-of-a-string) |
