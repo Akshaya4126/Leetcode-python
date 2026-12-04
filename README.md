@@ -53,6 +53,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
+| [0724-find-pivot-index](https://github.com/Akshaya4126/Leetcode-python/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
@@ -632,5 +633,6 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Akshaya4126/Leetcode-python/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
