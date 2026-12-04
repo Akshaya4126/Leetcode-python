@@ -20,6 +20,7 @@
 | [0036-valid-sudoku](https://github.com/Akshaya4126/Leetcode-python/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Akshaya4126/Leetcode-python/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0047-permutations-ii) |
@@ -160,6 +161,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Akshaya4126/Leetcode-python/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akshaya4126/Leetcode-python/tree/master/0144-binary-tree-preorder-traversal) |
@@ -301,6 +303,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Akshaya4126/Leetcode-python/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/Akshaya4126/Leetcode-python/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0119-pascals-triangle-ii) |
@@ -353,6 +356,7 @@
 | [0027-remove-element](https://github.com/Akshaya4126/Leetcode-python/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Akshaya4126/Leetcode-python/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Akshaya4126/Leetcode-python/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Akshaya4126/Leetcode-python/tree/master/0125-valid-palindrome) |
@@ -658,4 +662,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Akshaya4126/Leetcode-python/tree/master/0322-coin-change) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Akshaya4126/Leetcode-python/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
