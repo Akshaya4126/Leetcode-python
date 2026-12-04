@@ -57,6 +57,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0322-coin-change](https://github.com/Akshaya4126/Leetcode-python/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0407-trapping-rain-water-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
 | [0682-baseball-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Akshaya4126/Leetcode-python/tree/master/0724-find-pivot-index) |
@@ -137,6 +138,7 @@
 | [0207-course-schedule](https://github.com/Akshaya4126/Leetcode-python/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Akshaya4126/Leetcode-python/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Akshaya4126/Leetcode-python/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Akshaya4126/Leetcode-python/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
@@ -504,6 +506,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Akshaya4126/Leetcode-python/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0407-trapping-rain-water-ii) |
 | [0743-network-delay-time](https://github.com/Akshaya4126/Leetcode-python/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -580,6 +583,7 @@
 | [0130-surrounded-regions](https://github.com/Akshaya4126/Leetcode-python/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Akshaya4126/Leetcode-python/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
+| [0407-trapping-rain-water-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 ## Doubly-Linked List
