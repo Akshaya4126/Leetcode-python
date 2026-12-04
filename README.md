@@ -239,6 +239,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Akshaya4126/Leetcode-python/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/Akshaya4126/Leetcode-python/tree/master/2288-apply-discount-to-prices) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 ## Sorting
 |  |
