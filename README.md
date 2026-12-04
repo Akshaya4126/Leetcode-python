@@ -57,6 +57,7 @@
 | [0322-coin-change](https://github.com/Akshaya4126/Leetcode-python/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya4126/Leetcode-python/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Akshaya4126/Leetcode-python/tree/master/0416-partition-equal-subset-sum) |
+| [0682-baseball-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Akshaya4126/Leetcode-python/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Akshaya4126/Leetcode-python/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
@@ -172,6 +173,7 @@
 | [0155-min-stack](https://github.com/Akshaya4126/Leetcode-python/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/Akshaya4126/Leetcode-python/tree/master/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/Akshaya4126/Leetcode-python/tree/master/0232-implement-queue-using-stacks) |
+| [0682-baseball-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/0682-baseball-game) |
 ## Design
 |  |
 | ------- |
@@ -459,6 +461,7 @@
 | [0067-add-binary](https://github.com/Akshaya4126/Leetcode-python/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Akshaya4126/Leetcode-python/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Akshaya4126/Leetcode-python/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
