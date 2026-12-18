@@ -80,6 +80,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akshaya4126/Leetcode-python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/0240-search-a-2d-matrix-ii) |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 ## Tree
 |  |
@@ -308,6 +309,7 @@
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
 | [0781-rabbits-in-forest](https://github.com/Akshaya4126/Leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/2769-find-the-maximum-achievable-number) |
 | [3360-stone-removal-game](https://github.com/Akshaya4126/Leetcode-python/tree/master/3360-stone-removal-game) |
@@ -349,15 +351,18 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Akshaya4126/Leetcode-python/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Akshaya4126/Leetcode-python/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Akshaya4126/Leetcode-python/tree/master/1447-simplified-fractions) |
 ## Two Pointers
 |  |
@@ -696,4 +701,16 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Akshaya4126/Leetcode-python/tree/master/0084-largest-rectangle-in-histogram) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
