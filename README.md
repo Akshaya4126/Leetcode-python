@@ -68,6 +68,7 @@
 | [1514-path-with-maximum-probability](https://github.com/Akshaya4126/Leetcode-python/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1901-find-a-peak-element-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Akshaya4126/Leetcode-python/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Akshaya4126/Leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Akshaya4126/Leetcode-python/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Binary Search
 |  |
@@ -335,6 +336,7 @@
 | [0509-fibonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshaya4126/Leetcode-python/tree/master/1137-n-th-tribonacci-number) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Akshaya4126/Leetcode-python/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Akshaya4126/Leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Backtracking
 |  |
 | ------- |
@@ -680,6 +682,7 @@
 | ------- |
 | [0724-find-pivot-index](https://github.com/Akshaya4126/Leetcode-python/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Akshaya4126/Leetcode-python/tree/master/1480-running-sum-of-1d-array) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Akshaya4126/Leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Quicksort
 |  |
 | ------- |
@@ -713,4 +716,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Akshaya4126/Leetcode-python/tree/master/1201-ugly-number-iii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Akshaya4126/Leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
